@@ -1,7 +1,7 @@
 # Eddie (Hung-Ta Lai) — Open Resume
 
 Founder & CEO of **ExoPulse** — closed-loop AI medical exoskeletons for elder
-mobility. BMI / HMI researcher at NYCU. Shipping research from lab to clinic.
+mobility. BMI / HMI researcher at NYCU.
 
 ## Resumes
 
